@@ -7,7 +7,9 @@
   <p>Developed by <strong>Wh1t3Cr0w</strong></p>
   <p><em>Built with Apple Shortcuts. Powered by curiosity.</em></p>
 
-  [Español](#español) · [English](#english)
+  [Español](#español) · [English](#english) · [License](LICENSE.md)
+
+  <p>Free for personal use · Proprietary software</p>
 </div>
 
 ---
@@ -53,6 +55,10 @@ CrowLoader se ejecuta mediante Atajos. Puede solicitar acceso a Fotos y a págin
 
 Utilízalo únicamente con contenido propio o para el que tengas autorización de descarga. Respeta las restricciones de acceso, los derechos de autor y las condiciones de cada servicio. CrowLoader no es una aplicación oficial de Apple, Instagram, Meta ni X.
 
+### Licencia
+
+**CrowLoader Proprietary License v1.0.** Copyright © 2026 Wh1t3Cr0w. Todos los derechos reservados. CrowLoader es gratuito para uso personal y no comercial; no es software de código abierto. Comparte el enlace oficial, no copias del atajo. Cualquier redistribución, versión derivada o uso comercial fuera de los permisos y excepciones aplicables requiere autorización del titular. Consulta la [licencia completa](LICENSE.md).
+
 ### Soporte
 
 Si encuentras un error, abre una incidencia (Issue) en GitHub una vez que el repositorio esté publicado. Indica el modelo de iPhone, la versión de iOS, el tipo de contenido, el navegador y el mensaje de error. No compartas credenciales, cookies ni información privada.
@@ -97,6 +103,10 @@ Features depend on media availability, iOS, browser sessions and changes to Inst
 CrowLoader runs in Apple Shortcuts. It may request access to Photos and web pages and make network requests to the necessary media and services, including FxTwitter for X posts. No companion shortcuts are required.
 
 Use it only for media you own or are authorized to download. Respect access restrictions, copyright and service terms. CrowLoader is not an official Apple, Instagram, Meta or X application.
+
+### License
+
+**CrowLoader Proprietary License v1.0.** Copyright © 2026 Wh1t3Cr0w. All rights reserved. CrowLoader is free for personal, non-commercial use; it is not open-source software. Share the official link rather than copies of the shortcut. Redistribution, derivative versions or commercial use beyond applicable permissions and exceptions require the rights holder’s authorization. See the [full license](LICENSE.md).
 
 ### Support
 
