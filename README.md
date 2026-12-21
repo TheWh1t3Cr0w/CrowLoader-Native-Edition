@@ -10,6 +10,8 @@
   [Español](#español) · [English](#english) · [License](LICENSE.md)
 
   <p>Free for personal use · Proprietary software</p>
+
+  **[Download / Descargar · v1.0.0](https://github.com/TheWh1t3Cr0w/CrowLoader-Native-Edition/releases/tag/v1.0.0)**
 </div>
 
 ---
@@ -34,7 +36,7 @@ CrowLoader Native Edition es un atajo autónomo para descargar fotografías y v�
 
 ### Instalación
 
-1. Abre la sección **Releases** de este repositorio cuando esté disponible la primera versión.
+1. Abre la sección [Releases](https://github.com/TheWh1t3Cr0w/CrowLoader-Native-Edition/releases) de este repositorio y selecciona la versión v1.0.0.
 2. Descarga el archivo `.shortcut` firmado y ábrelo en tu iPhone.
 3. Añádelo a la app **Atajos**.
 4. Abre una publicación que tengas derecho a descargar y comparte su enlace con CrowLoader. Para las funciones avanzadas de Instagram, abre el contenido en Safari y comparte la página desde allí.
@@ -64,7 +66,7 @@ Utilízalo únicamente con contenido propio o para el que tengas autorización d
 
 ### Soporte
 
-Si encuentras un error, abre una incidencia (Issue) en GitHub una vez que el repositorio esté publicado. Indica el modelo de iPhone, la versión de iOS, el tipo de contenido, el navegador y el mensaje de error. No compartas credenciales, cookies ni información privada.
+Si encuentras un error, abre una incidencia (Issue) en GitHub. Indica el modelo de iPhone, la versión de iOS, el tipo de contenido, el navegador y el mensaje de error. No compartas credenciales, cookies ni información privada.
 
 ---
 
@@ -86,7 +88,7 @@ CrowLoader Native Edition is a standalone Apple Shortcut for downloading your ow
 
 ### Installation
 
-1. Open this repository's **Releases** section once the first release is available.
+1. Open this repository's [Releases](https://github.com/TheWh1t3Cr0w/CrowLoader-Native-Edition/releases) section and select v1.0.0.
 2. Download the signed `.shortcut` file and open it on your iPhone.
 3. Add it to the **Shortcuts** app.
 4. Open media you are authorized to download and share the link with CrowLoader. For advanced Instagram features, open the content in Safari and share the web page from Safari.
@@ -116,7 +118,7 @@ Use it only for media you own or are authorized to download. Respect access rest
 
 ### Support
 
-Once the repository is public, report bugs in GitHub Issues with the iPhone model, iOS version, content type, browser and error message. Do not share credentials, cookies or private information.
+Report bugs in GitHub Issues with the iPhone model, iOS version, content type, browser and error message. Do not share credentials, cookies or private information.
 
 ---
 
