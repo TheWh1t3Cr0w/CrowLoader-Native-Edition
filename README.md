@@ -20,6 +20,9 @@ CrowLoader Native Edition es un atajo autónomo para descargar fotografías y v�
 
 > Un buen proyecto no necesita hacerlo todo. Necesita hacer bien aquello que promete.
 
+> [!WARNING]
+> **Advertencia de uso responsable y responsabilidad:** cada usuario es responsable del uso que haga de CrowLoader y de los contenidos que descargue. Utiliza el atajo únicamente con contenidos propios o que estés autorizado a descargar. No lo utilices para vulnerar derechos de autor o privacidad, acceder a contenidos sin autorización ni realizar actividades ilícitas. En la medida permitida por la legislación aplicable, el desarrollador no se hace responsable de los daños, infracciones o consecuencias derivados del uso indebido, ilícito o no autorizado del atajo. Esta advertencia no limita los derechos ni las responsabilidades que la ley declare irrenunciables.
+
 ### Funciones
 
 - **Instagram:** fotografías, vídeos y carruseles de contenido compatible.
@@ -68,6 +71,9 @@ Si encuentras un error, abre una incidencia (Issue) en GitHub una vez que el rep
 ## English
 
 CrowLoader Native Edition is a standalone Apple Shortcut for downloading your own or authorized Instagram and X photos and videos on an iPhone. It focuses on simplicity and saving media to a single Photos album.
+
+> [!WARNING]
+> **Responsible use and liability notice:** each user is responsible for how they use CrowLoader and the content they download. Use the shortcut only for content you own or are authorized to download. Do not use it to violate copyright or privacy, access content without authorization, or engage in unlawful activities. To the extent permitted by applicable law, the developer is not responsible for harm, infringements or consequences arising from misuse, unlawful or unauthorized use of the shortcut. This notice does not limit any rights or liabilities that cannot legally be waived.
 
 ### Features
 
