@@ -6,6 +6,7 @@
   <p><strong>Media downloader for iPhone · Apple Shortcuts</strong></p>
   <p>Developed by <strong>Wh1t3Cr0w</strong></p>
   <p><em>Built with Apple Shortcuts. Powered by curiosity.</em></p>
+  <p><a href="https://x.com/_wh1t3cr0w_"><img alt="Follow me on X / Sígueme en X" src="https://img.shields.io/badge/Follow%20me%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white"></a></p>
 
   [Español](#español) · [English](#english) · [License](LICENSE.md)
 
