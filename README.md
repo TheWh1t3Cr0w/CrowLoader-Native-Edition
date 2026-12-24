@@ -10,7 +10,7 @@
 
   [Español](#español) · [English](#english) · [License](LICENSE.md)
 
-  <p>Free for personal use · Proprietary software</p>
+  <p>Free software · GNU GPLv3</p>
 
   **[Download / Descargar · v1.0.0](https://github.com/TheWh1t3Cr0w/CrowLoader-Native-Edition/releases/tag/v1.0.0)**
 </div>
@@ -63,7 +63,7 @@ Utilízalo únicamente con contenido propio o para el que tengas autorización d
 
 ### Licencia
 
-**CrowLoader Proprietary License v1.0.** Copyright © 2026 Wh1t3Cr0w. Todos los derechos reservados. CrowLoader es gratuito para uso personal y no comercial; no es software de código abierto. Comparte el enlace oficial, no copias del atajo. Cualquier redistribución, versión derivada o uso comercial fuera de los permisos y excepciones aplicables requiere autorización del titular. Consulta la [licencia completa](LICENSE.md).
+**GNU General Public License v3.0 (GPL-3.0-only).** Copyright © 2026 Wh1t3Cr0w. CrowLoader Native Edition v1.0.0 se publica bajo esta licencia de software libre. Puedes usar, estudiar, modificar y redistribuir el atajo, incluso comercialmente, conforme a la GPLv3. Al distribuir versiones modificadas, conserva los avisos de autoría y licencia, indica los cambios y facilita el código fuente correspondiente bajo la misma licencia. El software se proporciona sin garantía, en los términos de la GPLv3. Consulta la [licencia completa](LICENSE.md). La advertencia de uso responsable no añade restricciones a los derechos otorgados por la GPLv3.
 
 ### Soporte
 
@@ -115,7 +115,7 @@ Use it only for media you own or are authorized to download. Respect access rest
 
 ### License
 
-**CrowLoader Proprietary License v1.0.** Copyright © 2026 Wh1t3Cr0w. All rights reserved. CrowLoader is free for personal, non-commercial use; it is not open-source software. Share the official link rather than copies of the shortcut. Redistribution, derivative versions or commercial use beyond applicable permissions and exceptions require the rights holder’s authorization. See the [full license](LICENSE.md).
+**GNU General Public License v3.0 (GPL-3.0-only).** Copyright © 2026 Wh1t3Cr0w. CrowLoader Native Edition v1.0.0 is released under this free software license. You may use, study, modify and redistribute the shortcut, including commercially, in accordance with GPLv3. When distributing modified versions, preserve copyright and license notices, identify changes and provide the corresponding source under the same license. The software is provided without warranty under the terms of GPLv3. See the [full license](LICENSE.md). The responsible-use notice does not impose additional restrictions on the rights granted by GPLv3.
 
 ### Support
 
