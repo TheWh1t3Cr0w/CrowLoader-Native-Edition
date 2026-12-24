@@ -12,6 +12,8 @@
 
   <p>Free software · GNU GPLv3</p>
 
+  **[Código fuente / Source code · v1.0.0](source/v1.0.0)**
+
   **[Download / Descargar · v1.0.0](https://github.com/TheWh1t3Cr0w/CrowLoader-Native-Edition/releases/tag/v1.0.0)**
 </div>
 
